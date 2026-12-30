@@ -56,25 +56,25 @@ The user creation script reads a list of names, creates the `_USERS` OU, and cre
 
 CLIENT1 at the Windows login screen, set to sign in to the `MYDOMAIN` domain.
 
-![CLIENT1 login screen showing Sign in to: MYDOMAIN](images/01-client1-login-screen.png)
+![CLIENT1 login screen showing Sign in to: MYDOMAIN](01-client1-login-screen.png)
 
 ### Bulk-created users in Active Directory
 
 Active Directory Users and Computers on the DC, showing the `_USERS` OU filled with the generated accounts.
 
-![Active Directory Users and Computers showing many users in the _USERS OU](images/02-ad-users-and-computers-users-ou.png)
+![Active Directory Users and Computers showing many users in the _USERS OU](02-ad-users-and-computers-users-ou.png)
 
 ### DHCP lease and client IP configuration
 
 Left: the DHCP address lease on the DC for CLIENT1. Right: `ipconfig` on CLIENT1 showing 172.16.0.100, subnet mask 255.255.255.0, gateway 172.16.0.1 and DNS suffix mydomain.com.
 
-![DHCP address lease on the DC next to ipconfig output on CLIENT1](images/03-dhcp-lease-and-client-ipconfig.png)
+![DHCP address lease on the DC next to ipconfig output on CLIENT1](03-dhcp-lease-and-client-ipconfig.png)
 
 ### PowerShell user creation
 
 The PowerShell ISE running the user creation script, with Active Directory Users and Computers open alongside.
 
-![PowerShell ISE running the create users script](images/04-powershell-ise-create-users.png)
+![PowerShell ISE running the create users script](04-powershell-ise-create-users.png)
 
 ## What I learned
 
